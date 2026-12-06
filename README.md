@@ -51,7 +51,7 @@
   <p style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #94a3b8; font-weight: 600; margin-bottom: 14px;">
     Tech Stack · Auto-detected
   </p>
-  <img src="https://skillicons.dev/icons?i=typescript,react,nextjs,nodejs,python,postgres,redis,docker,js,html" height="42" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=typescript,react,nextjs,nodejs,python,postgres,redis,docker,js,html,java" height="42" alt="Tech Stack"/>
 </div>
 <!--TECH-STACK-END-->
 
