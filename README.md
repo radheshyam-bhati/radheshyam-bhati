@@ -27,10 +27,8 @@
 
 <!--TECH-STACK-START-->
 <div align="center">
-  <p style="font-size: 0.75rem; letter-spacing: 0.15em; text-transform: uppercase; color: #94a3b8; font-weight: 600; margin-bottom: 14px;">
-    Tech Stack · Auto-detected
-  </p>
-  <img src="https://skillicons.dev/icons?i=typescript,react,nextjs,nodejs,python,postgres,redis,docker,js,html,java" height="42" alt="Tech Stack"/>
+  <p><strong>Tech Stack</strong></p>
+  <img src="https://skillicons.dev/icons?i=typescript,react,nextjs,nodejs,python,postgres,redis,docker,js,html,java&amp;perline=6" alt="TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Redis, Docker, JavaScript, HTML, and Java" height="84">
 </div>
 <!--TECH-STACK-END-->
 
